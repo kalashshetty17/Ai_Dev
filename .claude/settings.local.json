@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /d/AI_Dev/ai-developments/backend)",
+      "Bash(mkdir -p /d/AI_Dev/ai-developments/frontend/src/components)",
+      "Bash(curl -s http://localhost:8000/api/developments)",
+      "Bash(curl -s \"http://localhost:8000/api/developments?domain=image+generation\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(f'Total: {d[\\\\\"total\\\\\"]}, Domain: {d[\\\\\"domain\\\\\"]}'\\); [print\\(f'  [{x[\\\\\"source\\\\\"]}] {x[\\\\\"title\\\\\"][:60]}'\\) for x in d['developments'][:4]]\")",
+      "Bash(python3 -c ' *)",
+      "Bash(curl -s \"http://localhost:8000/api/developments?domain=retrieval+augmented+generation\")",
+      "Bash(xargs grep *)"
+    ]
+  }
+}
